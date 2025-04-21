@@ -48,4 +48,9 @@
 | 400 | User-ended error. | Double check documentation to check if request is valid. |
 | 500 | Server-ended error. | Contact backend team immediately. |
 
+**References**
+
+> [!NOTE]
+> link (do not obfuscate) URLs to the files in the repository that handles this endpoint.
+
 ---
