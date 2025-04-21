@@ -15,6 +15,13 @@ Examples:
 
 When creating an endpoint, make sure to describe the following in the file. View [Example API](https://github.com/dlsu-lscs/leap25-backend/wiki/Example-API) for a practical example.
 
-| Field  | Required | Format                    | Remarks |
-| ------ | -------- | ------------------------- | ------- |
-| Method | Yes      | ``## METHOD `endpoint` `` |         |
+| Field    | Required | Heading Format            | Remarks                                |
+| -------- | -------- | ------------------------- | -------------------------------------- | ---------- |
+| Method   | Yes      | ``## METHOD `endpoint` `` |                                        |
+| Fields   | Yes      | `**Fields**`              | Use an MD table as follows:<br><br>``` |
+| Field    | Type     | Description               | Example                                | Required   |
+| -------- | -------- | -------------------       | -----------------                      | ---------- |
+| name     | string   | The user's name           | "Alice"                                | Yes        |
+| age      | int      | The user's age            | 25                                     | No         |
+| email    | string   | Contact email             | "a@b.com"                              | Yes        |
+| ```      |
