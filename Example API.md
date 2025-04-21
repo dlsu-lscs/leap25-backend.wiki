@@ -1,4 +1,4 @@
-## ACTION `/end/point`
+## METHOD `/end/point`
 
 > [!IMPORTANT]
 > Use this to note something that REALLY REALLY needs to be known about the endpoint before use.
