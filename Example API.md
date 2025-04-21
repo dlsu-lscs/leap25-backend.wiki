@@ -8,14 +8,13 @@
 
 **Fields**
 
-_(example only to better contextualize)._
-| Field | Type | Description | Example | Required |
-| --------------- | ------ | ------------------------- | ----------- | -------- |
-| info.name.first | string | User's first name | `Test` | Yes |
-| info.name.last | string | User's last name | `User` | Yes |
-| info.username | string | User's handle/username | `@testuser` | Yes |
-| info.batchid | string | Batch ID of the user | `123` | No |
-| info.program | string | Academic program enrolled | `BSCS-ST` | No |
+| Field           | Type   | Description               | Example   | Required |
+| --------------- | ------ | ------------------------- | --------- | -------- |
+| info.name.first | string | User's first name         | `Zel`     | Yes      |
+| info.name.last  | string | User's last name          | `Kim`     | Yes      |
+| info.username   | string | User's handle/username    | `@zelkim` | Yes      |
+| info.batchid    | string | Batch ID of the user      | `123`     | No       |
+| info.program    | string | Academic program enrolled | `BSCS-ST` | No       |
 
 **Request Example**
 
@@ -41,3 +40,12 @@ _(example only to better contextualize)._
     "user": {...}
 }
 ```
+
+**Response Codes**
+| Response Code | Description | Recommended action |
+| ------------- | ----------- | ------------------ |
+| 200 | Success. Action pushed through successfully. | N/A |
+| 400 | User-ended error. | Double check documentation to check if request is valid. |
+| 500 | Server-ended error. | Contact backend team immediately. |
+
+---
