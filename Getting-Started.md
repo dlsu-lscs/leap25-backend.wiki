@@ -15,6 +15,6 @@ Examples:
 
 When creating an endpoint, make sure to describe the following in the file. View [Example API](https://github.com/dlsu-lscs/leap25-backend/wiki/Example-API) for a practical example.
 
-| Field  | Required | Format                   | Remarks |
-| ------ | -------- | ------------------------ | ------- |
-| Method | Yes      | `## METHOD \`endpoint\`` |         |
+| Field  | Required | Format                    | Remarks |
+| ------ | -------- | ------------------------- | ------- |
+| Method | Yes      | ``## METHOD `endpoint` `` |         |
