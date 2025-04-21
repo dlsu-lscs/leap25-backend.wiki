@@ -1,0 +1,45 @@
+# Sample Major Feature API Documentation
+
+## ACTION `/end/point`
+
+> [!IMPORTANT]
+> Use this to note something that REALLY REALLY needs to be known about the endpoint before use.
+
+> [!NOTE]
+> For minor stuff like clarrifications.
+
+### Fields
+
+_(example only to better contextualize)._
+| Field | Type | Description | Example | Required |
+| --------------- | ------ | ------------------------- | ----------- | -------- |
+| info.name.first | string | User's first name | `Test` | Yes |
+| info.name.last | string | User's last name | `User` | Yes |
+| info.username | string | User's handle/username | `@testuser` | Yes |
+| info.batchid | string | Batch ID of the user | `123` | No |
+| info.program | string | Academic program enrolled | `BSCS-ST` | No |
+
+## Request Example
+
+```json
+{
+  "info": {
+    "name": {
+      "first": "Test",
+      "last": "User"
+    },
+    "username": "@testuser",
+    "batchid": "123",
+    "program": "BSCS-ST"
+  }
+}
+```
+
+## Response Example
+
+```json
+{
+    "status": "ok",
+    "user": {...}
+}
+```
