@@ -1,5 +1,3 @@
-# Sample Major Feature API Documentation
-
 ## ACTION `/end/point`
 
 > [!IMPORTANT]
@@ -8,7 +6,7 @@
 > [!NOTE]
 > For minor stuff like clarrifications.
 
-### Fields
+#### Fields
 
 _(example only to better contextualize)._
 | Field | Type | Description | Example | Required |
@@ -19,7 +17,7 @@ _(example only to better contextualize)._
 | info.batchid | string | Batch ID of the user | `123` | No |
 | info.program | string | Academic program enrolled | `BSCS-ST` | No |
 
-## Request Example
+#### Request Example
 
 ```json
 {
@@ -35,7 +33,7 @@ _(example only to better contextualize)._
 }
 ```
 
-## Response Example
+#### Response Example
 
 ```json
 {
